@@ -1,0 +1,18 @@
+[Desktop Entry]
+Categories=Graphics;RasterGraphics;Qt;
+Comment[en_US]=Its just a painting app, thats enough
+Comment=Its just a painting app, thats enough
+Exec=python3 %k/home/drifterking4/Desktop/New Folder/files/paint.py %f
+GenericName[en_US]=
+GenericName=
+Icon=/home/drifterking4/Desktop/New Folder/files/logo.png
+MimeType=image/webp;image/tiff;image/png;image/jpeg;image/bmp;
+Name[en_US]=DriftPaint
+Name=DriftPaint
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
